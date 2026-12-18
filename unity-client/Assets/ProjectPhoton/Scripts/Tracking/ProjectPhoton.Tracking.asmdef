@@ -1,0 +1,24 @@
+{
+    "name": "ProjectPhoton.Tracking",
+    "rootNamespace": "ProjectPhoton.Tracking",
+    "references": [
+        "ProjectPhoton.Core",
+        "ProjectPhoton.Config",
+        "ProjectPhoton.Camera",
+        "Unity.XR.ARFoundation",
+        "Unity.XR.ARSubsystems",
+        "Unity.XR.CoreUtils",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

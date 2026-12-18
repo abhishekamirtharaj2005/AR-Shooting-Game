@@ -1,0 +1,23 @@
+{
+    "name": "ProjectPhoton.Security",
+    "rootNamespace": "ProjectPhoton.Security",
+    "references": [
+        "ProjectPhoton.Core",
+        "ProjectPhoton.Config",
+        "ProjectPhoton.Tracking",
+        "ProjectPhoton.Networking",
+        "ProjectPhoton.Combat",
+        "ProjectPhoton.UI",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

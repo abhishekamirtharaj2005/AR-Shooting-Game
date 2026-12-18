@@ -1,0 +1,21 @@
+{
+    "name": "ProjectPhoton.Camera",
+    "rootNamespace": "ProjectPhoton.Camera",
+    "references": [
+        "ProjectPhoton.Core",
+        "ProjectPhoton.Config",
+        "Unity.XR.ARFoundation",
+        "Unity.XR.ARSubsystems",
+        "Unity.XR.CoreUtils",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

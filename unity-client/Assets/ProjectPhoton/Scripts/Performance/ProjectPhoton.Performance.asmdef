@@ -1,0 +1,24 @@
+{
+    "name": "ProjectPhoton.Performance",
+    "rootNamespace": "ProjectPhoton.Performance",
+    "references": [
+        "ProjectPhoton.Core",
+        "ProjectPhoton.Config",
+        "ProjectPhoton.VFX",
+        "ProjectPhoton.UI",
+        "Unity.XR.ARFoundation",
+        "Unity.XR.ARSubsystems",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,20 @@
+{
+    "name": "ProjectPhoton.Modes",
+    "rootNamespace": "ProjectPhoton.Modes",
+    "references": [
+        "ProjectPhoton.Core",
+        "ProjectPhoton.Config",
+        "ProjectPhoton.Networking",
+        "ProjectPhoton.Combat",
+        "ProjectPhoton.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

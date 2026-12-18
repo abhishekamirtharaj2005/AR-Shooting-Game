@@ -1,0 +1,42 @@
+{
+    "name": "ProjectPhoton.Editor",
+    "rootNamespace": "ProjectPhoton.Editor",
+    "references": [
+        "ProjectPhoton.Core",
+        "ProjectPhoton.Config",
+        "ProjectPhoton.Camera",
+        "ProjectPhoton.Tracking",
+        "ProjectPhoton.Networking",
+        "ProjectPhoton.Combat",
+        "ProjectPhoton.Modes",
+        "ProjectPhoton.Security",
+        "ProjectPhoton.Performance",
+        "ProjectPhoton.Input",
+        "ProjectPhoton.VFX",
+        "ProjectPhoton.UI",
+        "ProjectPhoton.Game",
+        "Unity.XR.ARFoundation",
+        "Unity.XR.ARSubsystems",
+        "Unity.XR.ARCore",
+        "Unity.XR.CoreUtils",
+        "Unity.XR.Management",
+        "Unity.XR.Management.Editor",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.Editor",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

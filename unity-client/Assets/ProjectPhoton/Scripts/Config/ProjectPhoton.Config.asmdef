@@ -1,0 +1,16 @@
+{
+    "name": "ProjectPhoton.Config",
+    "rootNamespace": "ProjectPhoton.Config",
+    "references": [
+        "ProjectPhoton.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

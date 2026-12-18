@@ -1,0 +1,22 @@
+{
+    "name": "ProjectPhoton.Game",
+    "rootNamespace": "ProjectPhoton.Game",
+    "references": [
+        "ProjectPhoton.Core",
+        "ProjectPhoton.Config",
+        "ProjectPhoton.Camera",
+        "ProjectPhoton.Tracking",
+        "ProjectPhoton.Input",
+        "ProjectPhoton.UI",
+        "Unity.XR.CoreUtils"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

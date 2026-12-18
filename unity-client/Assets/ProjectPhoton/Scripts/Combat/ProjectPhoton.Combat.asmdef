@@ -1,0 +1,21 @@
+{
+    "name": "ProjectPhoton.Combat",
+    "rootNamespace": "ProjectPhoton.Combat",
+    "references": [
+        "ProjectPhoton.Core",
+        "ProjectPhoton.Config",
+        "ProjectPhoton.Tracking",
+        "ProjectPhoton.Networking",
+        "ProjectPhoton.Input",
+        "ProjectPhoton.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
